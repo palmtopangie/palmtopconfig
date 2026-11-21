@@ -1,1 +1,17 @@
+# Ignore everything in the root directory
+/*
+
+# Do not ignore the .gitignore file itself
+!/.gitignore
+
+# Allow only cfg and custom folder
+!/cfg/app
+!/cfg/m0rehud
+!/cfg/overrides
+!/custom/
+
+# Ignore random junk
 *.cache
+*.scr
+*.txt
+/custom/aaaaaaaaaa_loadfirst_tf2_bot_detector
