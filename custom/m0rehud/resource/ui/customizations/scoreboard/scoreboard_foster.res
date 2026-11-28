@@ -50,9 +50,24 @@
         "textAlignment"                              "east"
         "pin_to_sibling"                             ""
     }
-    "BlueTeamPlayerCount"
-    {
-        "visible"                                    "0"
+	"BlueTeamPlayerCount"
+	{
+		"ControlName"								"CExLabel"
+		"FieldName"									"BlueTeamPlayerCount"
+		"XPos"										"0"
+		"YPos"										"1"
+		"Wide"										"100"
+		"Tall"										"15"
+		"Visible"									"1"
+		"Enabled"									"1"
+		"Font"										"ScoreboardVerySmall"
+		"FGColor"									"White"
+		"LabelText"									"%blueteamplayercount%"
+		"TextAlignment"								"center"
+
+		"Pin_To_Sibling"							"BluePlayerList"
+		"Pin_Corner_To_Sibling"						"PIN_CENTER_TOP"
+		"Pin_To_Sibling_Corner"						"PIN_CENTER_TOP"
     }
     "RedScoreBG"
     {
@@ -73,9 +88,24 @@
         "textAlignment"                              "west"
         "pin_to_sibling"                             ""
     }
-    "RedTeamPlayerCount"
-    {
-        "visible"                                    "0"
+	"RedTeamPlayerCount"
+	{
+		"ControlName"								"CExLabel"
+		"FieldName"									"RedTeamPlayerCount"
+		"XPos"										"0"
+		"YPos"										"1"
+		"Wide"										"100"
+		"Tall"										"15"
+		"Visible"									"1"
+		"Enabled"									"1"
+		"Font"										"ScoreboardVerySmall"
+		"FGColor"									"White"
+		"LabelText"									"%redteamplayercount%"
+		"TextAlignment"								"center"
+
+		"Pin_To_Sibling"							"RedPlayerList"
+		"Pin_Corner_To_Sibling"						"PIN_CENTER_TOP"
+		"Pin_To_Sibling_Corner"						"PIN_CENTER_TOP"
     }
     "ServerLabel"
     {
@@ -125,7 +155,24 @@
     }
     "MapName"
     {
-        "visible"                                    "0"
+        "ControlName"                                "CExLabel"
+        "FieldName"                                    "MapName"
+        "XPos"                                        "-5"
+        "YPos"                                        "0"
+        "ZPos"                                        "4"
+        "Wide"                                        "f0"
+        "Tall"                                        "10"
+        "Visible"                                    "1"
+        "Enabled"                                    "1"
+        "Font"                                        "ScoreboardVerySmall"
+        "FGColor"                                    "White"
+        "LabelText"                                    "%mapname%"
+        "TextAlignment"                                "east"
+        "alpha"                                        "255"
+
+        "Pin_To_Sibling"                            "Spectators"
+        "Pin_Corner_To_Sibling"                        "PIN_TOPRIGHT"
+        "Pin_To_Sibling_Corner"                        "PIN_BOTTOMRIGHT"
     }
     "LocalPlayerStatsPanel"
     {
