@@ -1149,7 +1149,7 @@
 		"ZPos"										"11"
 		"Wide"										"110"
 		"Tall"										"214"
-		"Visible"									"0"
+		"Visible"									"1"
 
 		"CloseButton"
 		{
