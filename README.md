@@ -4,22 +4,19 @@ This is my personal Team Fortress 2 config built for maximum visibility, competi
 
 **NOTE:** This config is completely reliant on [Mastercomfig](https://comfig.app), [Mastercomfigs settings](cfg/overrides/modules.cfg), my [autoexec.cfg](cfg/overrides/autoexec.cfg), and my [launch options](cfg/overrides/autoexec.cfg#L19), as they include the resolution, optimizations, and security focused Launch Arguments.
 
-**Regarding Casual:** I have literally no idea what works and what doesn't with my config, be it mods or settings. Test it yourself.
-
 ## Features
 * Maximized visibility with the use of Phong shading, Specular mapping, Bumpmaps, Lightwarps, Rimlighting, and Player shadows
 * Removed distractions such as shell casings, tracers, dominations, custom decals, gibs, and explosions
-* Flat textures
+* Fixed flat textures
 * Useful scripts for hiding the viewmodel, turning off chat, and other class specific scripts
 * Comments on every command and setting describing how it affects TF2
-* My custom m0rehud
+* My custom m0rehud + Missing unicode symbols fix for Linux systems
 * Disabled custom decals and sprays
 * Full legality under all TF2 competitive leagues
-* Enables deep [preloading](https://github.com/palmtopangie/palmtopconfig/blob/main/cfg/preload.cfg) through native TF2 methods
 
  ## Mods
 
-* [Resized Explosions, removed shellcasings and tracers](https://comfig.app/app)
+* [Custom Crosshair + Resized Explosions, removed shellcasings and tracers](https://comfig.app/app)
 * [Extended Domination Remover](https://gamebanana.com/mods/298459)
 * [Anti Noisemaker](https://cobyyolo.vip/mods/files/Anti-Noisemaker.vpk)
 * [Better Killfeed Icons](https://gamebanana.com/mods/406361)

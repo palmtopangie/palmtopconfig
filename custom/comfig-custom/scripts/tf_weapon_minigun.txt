@@ -60,9 +60,9 @@
 		}
 		"crosshair"
 		{
-			"file" "sprites/crosshairs"
-			"x" "64"
-			"y" "64"
+			"file" "vgui/replay/thumbnails/smallcrosshair7OL"
+			"x" "0"
+			"y" "0"
 			"width" "64"
 			"height" "64"
 		}

@@ -1,17 +1,26 @@
-# Ignore everything in the root directory
+# This gitignore is a fucking mess, wow.
+
+# Ignore everything in the root, plus the contents of maps and cfg
 /*
+/maps/*
+/cfg/*
 
 # Do not ignore the .gitignore file itself
 !/.gitignore
 
-# Allow only cfg and custom folder
-!/cfg/app
-!/cfg/m0rehud
-!/cfg/overrides
+# Re-include the folders
+!/cfg/
+!/maps/
 !/custom/
+
+# Re-include specific things inside them
+!/cfg/app/
+!/cfg/m0rehud/
+!/cfg/overrides/
+!/cfg/preload.cfg
+!/maps/preload_room.bsp
 
 # Ignore random junk
 *.cache
 *.scr
 *.txt
-/custom/aaaaaaaaaa_loadfirst_tf2_bot_detector
