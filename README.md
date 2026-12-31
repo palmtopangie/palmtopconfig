@@ -2,7 +2,7 @@
 
 This is my personal Team Fortress 2 config built for maximum visibility, competitive integrity, legality, and stability in mind.
 
-**NOTE:** This config is completely reliant on [Mastercomfig](https://comfig.app), [Mastercomfigs settings](cfg/overrides/modules.cfg), my [autoexec.cfg](cfg/overrides/autoexec.cfg), and my [launch options](cfg/overrides/autoexec.cfg#L21), as they include the resolution, optimizations, and security focused Launch Arguments.
+**NOTE:** This config is completely reliant on [Mastercomfig](https://comfig.app), [Mastercomfigs settings](cfg/overrides/modules.cfg), my [autoexec.cfg](cfg/overrides/autoexec.cfg), and my [launch options](cfg/overrides/autoexec.cfg#L21), as they include the resolution, optimizations, Linux specific commands, and preloading.
 
 ## Features
 * Maximized visibility with the use of Phong shading, Specular mapping, Bumpmaps, Lightwarps, Rimlighting, and Player shadows
